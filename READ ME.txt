@@ -1,0 +1,86 @@
+Amazon Sales Predictive Analysis
+
+Project Overview
+
+This project analyzes Amazon sales data and applies predictive analytics techniques to forecast sales amount using machine learning.
+
+The objective of the project was to identify the key business factors affecting sales and evaluate the performance of a predictive model.
+
+
+Business Problem
+
+Businesses need to understand sales trends and predict revenue to improve decision-making, inventory planning, and operational efficiency.
+
+This project aims to:
+
+* Analyze Amazon sales trends
+* Identify important sales drivers
+* Predict sales amount using machine learning
+
+
+Dataset
+
+Source: Kaggle Amazon Sales Dataset
+
+Key columns used:
+
+* Order Status
+* Fulfilment Type
+* Sales Channel
+* Category
+* SKU
+* Quantity
+* State
+* Promotions
+* Sales Amount
+
+
+Tools & Technologies
+
+* Python
+* Google Colab
+* Pandas
+* Matplotlib
+* Scikit-Learn
+* Random Forest Regressor
+
+
+Methodology
+
+1. Data Cleaning
+2. Missing Value Handling
+3. Exploratory Data Analysis (EDA)
+4. Feature Engineering
+5. Data Encoding
+6. Machine Learning Model Training
+7. Model Evaluation
+
+
+Model Used
+
+Random Forest Regressor
+
+Evaluation Metrics:
+
+* Mean Absolute Error (MAE)
+* R² Score
+
+
+Key Insights
+
+* Certain product categories generated higher sales.
+* Quantity ordered significantly influenced revenue.
+* Sales performance varied across states.
+* Fulfilment and promotions impacted sales amount.
+
+
+Future Improvements
+
+* Use advanced machine learning models
+* Improve prediction accuracy
+* Add sales forecasting dashboards
+
+Author
+
+Nithya
+Student
